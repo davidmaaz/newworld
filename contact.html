@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – NewWorld</title>
+    <meta name="description" content="Contactez NewWorld : une question, un projet ? Écrivez-nous via le formulaire.">
+    <link rel="icon" type="image/png" href="images/web-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/menu.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="logoSite" href="index.html">
+            <img src="images/logo_NewWorld.png" alt="NewWorld – retour à l'accueil">
+        </a>
+        <button class="menuToggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu">
+            <span class="menuBars"></span>
+        </button>
+        <nav id="menu-principal" aria-label="Navigation principale">
+            <a class="navlink" href="index.html">Accueil</a>
+            <a class="navlink" href="entreprise.html">L'entreprise</a>
+            <a class="navlink" href="organisation.html">Organisation</a>
+            <a class="navlink navContact" href="contact.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero contactHero">
+            <h1 class="heroH1">Nous contacter</h1>
+        </section>
+        <section class="contact">
+            <h2>Une question, un projet ?</h2>
+            <p class="accroche">Écrivez-nous, nous vous répondrons dans les meilleurs délais.</p>
+
+            <form class="carte formContact">
+                <label for="nom">Nom <span class="precision">(facultatif)</span></label>
+                <input type="text" id="nom" name="nom" autocomplete="name">
+
+                <label for="email">Adresse électronique <span class="precision">(obligatoire)</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <label for="message">Message <span class="precision">(obligatoire)</span></label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+
+            <p class="donnees-personnelles">
+                Les informations saisies dans ce formulaire sont utilisées uniquement pour répondre à votre demande.
+                Les champs indiqués comme obligatoires sont nécessaires au traitement du message.
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p class="copyright">© 2026 NewWorld – Tous droits réservés</p>
+    </footer>
+</body>
+</html>
